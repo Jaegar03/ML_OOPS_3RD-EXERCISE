@@ -9,11 +9,15 @@ mlops-unit1/
 ├── data/                      # Data directory (train, test, raw data)
 ├── src/                       # Source code directory
 │   ├── train.py              # Model training script
+│   ├── simple_iris_logistic.py # Simple Iris logistic regression example
 │   └── predict.py            # Model prediction script
 ├── models/                    # Trained model artifacts
 │   ├── logistic_regression_model.pkl
 │   ├── scaler.pkl
-│   └── model_metadata.json
+│   ├── model_metadata.json
+│   ├── logistic_regression_simple.pkl
+│   ├── scaler_simple.pkl
+│   └── metadata_simple.json
 ├── requirements.txt           # Python dependencies
 └── README.md                  # Project documentation
 ```
@@ -71,6 +75,19 @@ python src/train.py
 - Trained model: `models/logistic_regression_model.pkl`
 - Feature scaler: `models/scaler.pkl`
 - Model metadata: `models/model_metadata.json`
+
+### Simple Iris Logistic Regression
+
+Run the simplified Iris training example:
+
+```bash
+python src/simple_iris_logistic.py
+```
+
+**Output:**
+- Trained model: `models/logistic_regression_simple.pkl`
+- Feature scaler: `models/scaler_simple.pkl`
+- Model metadata: `models/metadata_simple.json`
 
 ### Making Predictions
 
@@ -149,7 +166,7 @@ Prediction script that:
 
 ## Author
 
-**Username**: JAGAR03  
+**Username**: Jaegar03  
 **Email**: kunutk03@gmail.com
 
 ## License

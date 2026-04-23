@@ -45,7 +45,9 @@ data/raw/
 data/*.csv
 data/*.xlsx
 
-# Model artifacts (optional - uncomment if you want to exclude)
+# Model artifacts
+models/
+# Optional explicit ignore patterns
 # models/*.pkl
 # models/*.joblib
 
